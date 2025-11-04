@@ -20,3 +20,25 @@ Open browser at http://localhost:5173 (Vite default) — the React app proxies r
 If you prefer to run parts separately:
 - Backend: activate the venv in `backend/.venv` and run `python app.py`
 - Frontend: run `npm install` then `npm run dev` inside the `frontend` folder
+
+
+# ❤ Heart Disease Prediction System
+
+A web-based machine learning project that predicts the likelihood of heart disease using patient health parameters.
+
+## 🚀 Tech Stack
+- *Frontend:* React (JavaScript)
+- *Backend:* Flask (Python)
+- *ML Model:* Random Forest Classifier
+
+## 🧩 Setup Instructions
+
+### Backend
+```bash
+cd backend
+pip install -r requirements.txt
+python app.py
+
+### Frontend
+npm install
+npm start
